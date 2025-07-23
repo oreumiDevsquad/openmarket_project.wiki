@@ -383,22 +383,17 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
 
 ## 7. 브랜치(Branch) 관리🛠️
 
-- 프로젝트 불러오기
-git clone https://깃헙주소
- * 마침표(.)를 찍어주면 파일만 가져와진다. 마침표안찍으면 폴더전체 생성됨.
+- 프로젝트 불러오기 : git clone https://깃헙주소
+ (마침표(.)를 찍어주면 파일만 가져와진다. 마침표안찍으면 폴더전체 생성됨.)
 
-- branch 확인
-git branch
+- branch 확인 : git branch
 
-- 브런치 생성
-git checkout -b 브랜치이름
+- 브런치 생성 : git checkout -b 브랜치이름
 
-- 원격저장소에 branch 추가
-git push --set-upstream origin f브랜치이름
-*축약형 :  git push -u origin feature/index브랜치이름
+- 원격저장소에 branch 추가 :
+  1) git push --set-upstream origin f브랜치이름
+  2) (축약형) git push -u origin feature/index브랜치이름
 
-- branch 변경
-git checkout 브랜치 이름
+- branch 변경 : git checkout 브랜치 이름
 
-- branch 삭제
-git branch -D 브랜치이름
+- branch 삭제 : git branch -D 브랜치이름
