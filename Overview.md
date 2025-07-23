@@ -397,3 +397,8 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
 - branch 변경 : git checkout 브랜치 이름
 
 - branch 삭제 : git branch -D 브랜치이름
+
+- 원격저장소에서 최신정보 가져오기 : git fetch origin
+
+- 특정 원격 브랜치만 가져오고 싶을 때 : git fetch origin index
+
