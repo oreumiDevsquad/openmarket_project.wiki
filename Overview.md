@@ -400,5 +400,5 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
 
 - 원격저장소에서 최신정보 가져오기 : git fetch origin
 
-- 특정 원격 브랜치만 가져오고 싶을 때 : git fetch origin index
+- 특정 원격 브랜치만 가져오고 싶을 때 : git fetch origin 브랜치이름
 
