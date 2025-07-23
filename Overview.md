@@ -24,7 +24,7 @@
 
   - **언어:** `HTML`, `CSS`, `Vanilla JavaScript`
   - **방식:** `MPA` (Multi-Page Application)
-  - **협업:** `GitHub-flow`
+  - **협업:** `Git-flow`
   - **GitHub Repository:** (https://github.com/oreumiDevsquad/openmarket_project)
 
 ### 👨‍👩‍👧‍👦 Devsquad 팀
