@@ -314,7 +314,7 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
 
 2.  **기능(Feature) 브랜치 생성**
 
-      - 최신 `develop` 브랜치에서 새로운 기능 개발을 위한 브랜치를 생성하고 이동합니다.
+      - 최신 `dev` 브랜치에서 새로운 기능 개발을 위한 브랜치를 생성하고 이동합니다.
       - 브랜치 이름은 **`feature/기능-설명`** 형식으로 만듭니다. (e.g., `feature/product-list`, `feature/login-validation`)
 
     <!-- end list -->
@@ -345,25 +345,25 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
     git push origin feature/product-list
     ```
 
-5.  **Pull Request (PR) 생성 (feature → develop)**
+5.  **Pull Request (PR) 생성 (feature → dev)**
 
-      - GitHub 저장소 페이지로 이동하여 **`feature/product-list` 브랜치를 `develop` 브랜치로 향하는 Pull Request를 생성**합니다.
-      - **[중요]** PR의 베이스 브랜치(받는 쪽)가 \*\*`develop`\*\*인지 꼭 확인해주세요\!
+      - GitHub 저장소 페이지로 이동하여 **`feature/product-list` 브랜치를 `dev` 브랜치로 향하는 Pull Request를 생성**합니다.
+      - **[중요]** PR의 베이스 브랜치(받는 쪽)가 \*\*`dev`\*\*인지 꼭 확인해주세요\!
       - **제목**과 **내용**을 상세히 작성합니다. (어떤 작업을 했는지, 어떻게 구현했는지 등)
       - 우측의 **Reviewers**에 **모든 팀원**을 지정합니다.
 
 6.  **코드 리뷰 및 Merge**
 
       - 다른 팀원들은 동료의 PR을 보고 코드 리뷰를 진행합니다.
-      - 피드백이 반영되고 **모든 팀원의 승인(Approve)을 받으면**, PR을 `develop` 브랜치로 **Merge** 합니다.
+      - 피드백이 반영되고 **모든 팀원의 승인(Approve)을 받으면**, PR을 `dev` 브랜치로 **Merge** 합니다.
       - Merge가 완료되면, 작업했던 `feature` 브랜치는 삭제합니다.
 
-7.  **배포 준비 (develop → main)**
+7.  **배포 준비 (dev → main)**
 
-      - `develop` 브랜치에 모든 기능이 통합되고 안정화되어 **배포할 준비가 되면**, `develop`에서 `main`으로 향하는 최종 PR을 생성합니다.
+      - `dev` 브랜치에 모든 기능이 통합되고 안정화되어 **배포할 준비가 되면**, `dev`에서 `main`으로 향하는 최종 PR을 생성합니다.
       - 이 작업은 보통 팀의 논의를 거쳐 진행됩니다.
 
-**⚠️ 주의:** **절대 `main`이나 `develop` 브랜치에 직접 커밋하거나 푸시하지 마세요\!** 모든 기능 개발은 반드시 **별도의 `feature` 브랜치**에서 진행해야 합니다.
+**⚠️ 주의:** **절대 `main`이나 `dev` 브랜치에 직접 커밋하거나 푸시하지 마세요\!** 모든 기능 개발은 반드시 **별도의 `feature` 브랜치**에서 진행해야 합니다.
 
 -----
 
