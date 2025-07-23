@@ -391,8 +391,8 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
 - 브런치 생성 : git checkout -b 브랜치이름
 
 - 원격저장소에 branch 추가 :
-  1) git push --set-upstream origin f브랜치이름
-  2) (축약형) git push -u origin feature/index브랜치이름
+  -  git push --set-upstream origin f브랜치이름
+  - (축약형) git push -u origin feature/index브랜치이름
 
 - branch 변경 : git checkout 브랜치 이름
 
