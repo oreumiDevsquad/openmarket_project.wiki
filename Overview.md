@@ -299,17 +299,17 @@ HTML 파일을 브라우저에서 실시간으로 확인하기 위해 VS Code의
   - **`feature` 브랜치**: 개별 기능을 개발하는 브랜치입니다. `feature/기능이름` 형식으로 만듭니다.
 
 
-**🌿 작업 순서 (develop → feature → develop → main)**
+**🌿 작업 순서 (dev → feature → dev → main)**
 
-1.  **`develop` 브랜치 최신화**
+1.  **`dev` 브랜치 최신화**
 
       - 작업을 시작하기 전, 항상 개발의 중심이 되는 로컬 `develop` 브랜치를 최신 상태로 유지해야 합니다.
 
     <!-- end list -->
 
     ```bash
-    git checkout develop
-    git pull origin develop
+    git checkout dev
+    git pull origin dev
     ```
 
 2.  **기능(Feature) 브랜치 생성**
